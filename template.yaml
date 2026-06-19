@@ -21,6 +21,7 @@ template:
     - education
     - group-work
     - test
+    - test2
 
   parameters:
     # --- Allgemein ---
