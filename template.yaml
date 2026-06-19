@@ -22,6 +22,7 @@ template:
     - group-work
     - test
     - test2
+    - test3
 
   parameters:
     # --- Allgemein ---
